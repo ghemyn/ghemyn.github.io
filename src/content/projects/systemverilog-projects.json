@@ -1,0 +1,10 @@
+{
+  "backgroundImage": "/images/svwaveformsLOW.png",
+  "title": "Custom 16-bit CPU / SystemVerilog",
+  "creationDate": "November 1 2026",
+  "finishDate": "9999",
+  "shortDescription": "A collection of projects to learn SystemVerilog and FPGA development.",
+  "longDescription": "The most interesting project is a custom 16-bit CPU with my own ISA. ",
+  "tags": ["FPGA", "SystemVerilog"],
+  "socialMediaLink": "https://github.com/ghemyn/sv-study-projects"
+}

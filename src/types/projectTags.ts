@@ -1,8 +1,10 @@
 export enum ProjectTag {
+	SystemVerilog = "SystemVerilog",
 	Cpp = "C++",
 	C = "C",
 	Python = "Python",
 	Embedded = "Embedded",
+	FPGA = "FPGA",
 	Audio = "Audio",
 	Robotics = "Robotics",
 	CV = "CV",
@@ -25,9 +27,11 @@ export enum ProjectTag {
 
 export const tagColors: Record<ProjectTag | string, string> = {
 	[ProjectTag.Cpp]: "#4c85ff",
+	[ProjectTag.SystemVerilog]: "#3b48c4",
 	[ProjectTag.C]: "#4c85ff",
 	[ProjectTag.Python]: "#fcd75e",
 	[ProjectTag.Embedded]: "#f34343",
+	[ProjectTag.FPGA]: "#2cc436",
 	[ProjectTag.Audio]: "#b1db61",
 	[ProjectTag.Robotics]: "#4ed460",
 	[ProjectTag.CV]: "#d7da5a",

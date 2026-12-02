@@ -2,7 +2,7 @@
   "backgroundImage": "/images/EarlyGPUOcclusionCullingTests2.png",
   "title": "Gemino",
   "creationDate": "December 10 2023",
-  "finishDate": "9999",
+  "finishDate": "October 1 2026",
   "shortDescription": "High performance GPU-driven rendering engine designed for dynamic applications. ",
   "longDescription": "Passion project for learning and experimenting with graphics programming.",
   "tags": ["Graphics", "Vulkan", "C++"],
